@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flexpense: a private, self-hosted expense ledger</title>
+<meta name="description" content="Flexpense reads your bank and card alerts from Gmail (read-only), reconciles them with statements and Splitwise, and shows what you really spent. It runs on your own computer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><a class="brand" href="./">Flexpense</a><nav><a href="privacy.html">Privacy policy</a></nav></header>
+
+<h1>A private expense ledger that runs on your own computer</h1>
+<p class="lead">Flexpense reads the payment alerts your bank, card and payment apps already email you, checks them against your statements and Splitwise, and shows what you actually spent, with the evidence behind every number.</p>
+
+<h2>What it does</h2>
+<ul>
+<li><b>Reads payment emails, read-only.</b> With your permission, Flexpense reads bank, card and payment-app emails in your Gmail. It cannot send, change or delete mail.</li>
+<li><b>Reconciles them.</b> Alerts give a running view, emailed statements confirm it, and Splitwise shares are folded in. Card repayments, transfers between your own accounts, refunds, mandates and failed payments are never counted as spending.</li>
+<li><b>Explains every figure.</b> Each entry shows which email or statement it came from and which rule decided it. Anything unclear goes to a short to-do list instead of being guessed.</li>
+<li><b>Reminds you.</b> Card bills and their due dates, salary and savings, and expenses you may want to split.</li>
+</ul>
+
+<h2>Who runs it</h2>
+<p>Flexpense is open-source software that one person installs for themselves. Each copy (an "instance") runs on its owner's own computer or server and is used only by that owner. There is no Flexpense account, no central service and no telemetry: the people who write Flexpense never receive your data.</p>
+
+<h2>How it uses your Google account</h2>
+<div class="note">
+<p>Flexpense asks for one Google permission, <code>gmail.readonly</code>, so that it can read payment emails and the statements attached to them. It uses that access only to build your own ledger, shown only to you. Read the <a href="privacy.html">privacy policy</a> for exactly what is read, where it is kept and how to remove it.</p>
+</div>
+
+<footer>Flexpense is free, open-source software. · <a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
